@@ -128,6 +128,8 @@
     body.playing #icons:hover, body.playing #icons:has(button:focus-visible) { opacity: 1; transition-duration: 0.2s; }
 
     #copyright { position: fixed; left: 18px; bottom: 12px; font-size: 10px; opacity: 0.5; z-index: 3; pointer-events: none; }
+    #copyright a { color: inherit; text-decoration: none; pointer-events: auto; transition: opacity 0.2s ease; }
+    #copyright:hover { opacity: 1; }
   </style>
 </head>
 <body>
@@ -177,7 +179,7 @@
 
   <div id="countdown" class="blend" aria-hidden="true">00:00:00</div>
 
-  <div id="copyright" class="blend">©2026 Tim Carpenter</div>
+  <div id="copyright" class="blend">©2026 <a href="https://tim-carpenter.com/">Tim Carpenter</a></div>
 
   <input type="checkbox" id="soundToggle" checked hidden>
   <input type="checkbox" id="invertToggle" hidden>
